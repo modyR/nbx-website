@@ -23,7 +23,7 @@ import {
 import { isSectionVisible } from "@/lib/sectionVisibility";
 import { DEFAULT_NAVBAR_PHONE } from "@/lib/phone";
 
-export const dynamic = "force-dynamic";
+export const revalidate = 3600; // ISR; refreshed instantly by /api/revalidate when the dashboard saves
 
 export default async function Home() {
   const [hero, profile, about, vp, services, expertise, industries, whynbs, contact, visibility] =
