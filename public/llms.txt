@@ -1,0 +1,12 @@
+# Nexus Business Solutions (NBS)
+
+> NBS is a business consultancy specializing in FMCG, beauty, cosmetics and agrochemical sectors, and an official Odoo ERP partner with 15+ years of multi-domain expertise across the MENA region.
+
+## Page
+- [Home](https://nexus-nbs.com/): single-page site with sections About, Services, Expertise, Industries, Why NBS, Company Profile and Contact
+
+## Resources
+- [Company profile (PDF)](https://nexus-nbs.com/NBS-Company%20Profile.pdf)
+
+## Contact
+- Email: moh.siblani@nexus-nbs.com
